@@ -701,13 +701,16 @@
   }
 
   /* ---------- writer ---------- */
-  var ta = $('#ta'), paper = $('#paper'), labelInput = $('#label'), hl = $('#hl'), hr = $('#hr');
+  var ta = $('#ta'), paper = $('#paper'), labelInput = $('#label') || { value: '' }, hl = $('#hl'), hr = $('#hr');
   var lastType = 'daily';
 
-  function autosize() {
-    ta.style.height = 'auto';
-    ta.style.height = ta.scrollHeight + 'px';
-  }
+ function caretToEnd() {
+  var sw = $('.sheetwrap'), top = sw.scrollTop;
+  var n = ta.value.length;
+  ta.setSelectionRange(n, n);
+  sw.scrollTop = top;
+}
+
   function updateCount() {
     var t = ta.value.trim();
     var n = t ? t.split(/\s+/).length : 0;

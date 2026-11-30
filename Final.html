@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Typewriter diary</title>
+<title>Saloni's Stories</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Special+Elite&display=swap" rel="stylesheet">
@@ -107,7 +107,9 @@
     padding: 0.65rem 0.6rem;
     cursor: pointer;
   }
-  .entry-btn:hover { background: var(--hover); }
+  .entry-btn:hover { 
+  background: var(--hover);
+  }
   .entry-btn[aria-current="true"] { background: var(--hover); box-shadow: inset 3px 0 0 var(--accent); }
   .entry-btn svg { flex: none; margin-top: 0.2rem; color: var(--ui-dim); }
   .entry-date { display: block; font-weight: 700; }
@@ -188,8 +190,12 @@
     font-family: "Special Elite", "Courier New", Courier, monospace;
     transition: transform 0.05s linear;
   }
-  .paper:focus-within { outline: 2px solid var(--focus); outline-offset: 3px; }
-  .paper.strike { transform: translateY(1px); }
+  .paper:focus-within { 
+  outline: 2px solid var(--focus); outline-offset: 3px; 
+  }
+  .paper.strike { 
+  transform: translateY(1px);
+   }
   .datehead {
     display: flex;
     flex-wrap: wrap;
